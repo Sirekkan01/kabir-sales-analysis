@@ -21,10 +21,10 @@ Ans: The performance was declining from 2010 at ₦104,720.00, ₦83,600.00, and
 ---
 
 ```markdown
-![Representative performance Table](image0.1.png)
-![Representative Formular Table 1](image0.2.png)
-![Representative Formular Table 2](image0.3.png)
-![Yearly Summary Table](image0.4.png)
+![Representative performance Table](image/image0.1.png)
+![Representative Formular Table 1](image/image0.2.png)
+![Representative Formular Table 2](image/image0.3.png)
+![Yearly Summary Table](image/image0.4.png)
 
 ---
 
